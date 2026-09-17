@@ -1,0 +1,8 @@
+Exclusive
+    Weather
+        [sun, snow, sand, rain, completly ban if one of the elemens is present]
+
+
+Inclusive
+    Trick Room
+        [Trick room, speed < 60, not banned but encouraved, Tailwind]
